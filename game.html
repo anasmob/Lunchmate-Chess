@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Play — LunchMate Chess</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/x-icon" href="Adobe Express - file.png">
+</head>
+<body class="page-game">
+
+  <header>
+    <h1>LunchMate Chess</h1>
+    <p>Beat boredom, one move at a time</p>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="game.html" aria-current="page">Play</a>
+      <a href="Howtoplay.html">How to Play</a>
+      <a href="About.html">About</a>
+      <a href="ContactUs.html">Contact</a>
+    </nav>
+  </header>
+
+  <main class="game-main">
+    <div class="game-layout">
+      <div class="game-panel">
+        <p class="game-eyebrow">Game mode</p>
+        <div class="game-mode-toggle" role="group" aria-label="Choose game mode">
+          <button type="button" id="mode-hotseat" class="mode-btn" aria-pressed="true">Player vs Player</button>
+          <button type="button" id="mode-ai" class="mode-btn" aria-pressed="false">Player vs AI</button>
+        </div>
+        <p class="game-mode-hint">White always moves first. In AI mode, you play White.</p>
+
+        <div id="game-status" class="game-status-line">White's turn</div>
+
+        <div class="timers game-timers">
+          <div class="timer white-timer">
+            <span>White</span>
+            <span id="white-time">10:00</span>
+          </div>
+          <div class="timer black-timer">
+            <span>Black</span>
+            <span id="black-time">10:00</span>
+          </div>
+        </div>
+
+        <button type="button" id="new-game-btn" class="game-new-btn">New game</button>
+
+        <div id="move-log" class="move-log-panel" aria-label="Move log"></div>
+      </div>
+
+      <div class="game-board-wrap">
+        <div class="board" id="chessboard" role="grid" aria-label="Chess board"></div>
+      </div>
+    </div>
+  </main>
+
+  <audio id="moveSound" src="chesspiecemovingsound 2.0.mp3" preload="auto"></audio>
+  <audio id="captureSound" src="chesspiecemovingsound 2.0.mp3" preload="auto"></audio>
+
+  <footer>
+    <p>&copy; 2026 LunchMate Chess. All rights reserved.</p>
+    <p>Made for bored coworkers worldwide.</p>
+    <ul>
+      <li><a href="https://instagram.com/">Instagram</a></li>
+      <li><a href="https://x.com/">X</a></li>
+      <li><a href="https://tiktok.com/">TikTok</a></li>
+    </ul>
+  </footer>
+
+  <div id="victory-popup" class="popup">
+    <div class="popup-content">
+      <h2 id="popup-title">Victory!</h2>
+      <p id="popup-message">You have won the game!</p>
+      <div class="popup-buttons">
+        <button type="button" id="popup-new-game">New Game</button>
+        <button type="button" id="popup-close">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="chess.js"></script>
+</body>
+</html>
