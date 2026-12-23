@@ -2,98 +2,57 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>How to Play Chess — LunchMate</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to play — LunchMate Chess</title>
+  <meta name="description" content="How chess pieces move, special moves and how a game ends.">
   <link rel="stylesheet" href="styles.css">
-  <link rel="icon" type="image/x-icon" href="Adobe Express - file.png">
+  <link rel="icon" type="image/png" href="logo.png">
 </head>
-<body class="page-guide">
-  <header>
-    <h1>LunchMate Chess</h1>
-    <p>Beat boredom, one move at a time</p>
+<body class="prose">
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="logo.png" alt="" width="32" height="32">LunchMate Chess</a>
     <nav>
-      <a href="index.html">Home</a>
       <a href="game.html">Play</a>
-      <a href="Howtoplay.html" aria-current="page">How to Play</a>
+      <a href="Howtoplay.html" aria-current="page">How to play</a>
       <a href="About.html">About</a>
       <a href="ContactUs.html">Contact</a>
     </nav>
   </header>
 
-  <main class="guide-main">
-    <article class="guide-article">
-      <header class="guide-header">
-        <h2>How to play chess</h2>
-        <p class="guide-intro">A short guide for beginners. LunchMate follows the same rules as over-the-board chess.</p>
-      </header>
+  <main>
+    <article class="column">
+      <h1>How to play</h1>
+      <p class="lead">Checkmate the other king: attack it so that it has no way out.</p>
 
-      <section class="guide-section">
-        <h3>Goal</h3>
-        <p>Checkmate your opponent’s king: the king must be under attack and have no legal way to escape, block, or capture the attacker. You can also win on time in LunchMate if your opponent’s clock runs out.</p>
-      </section>
+      <h2>The pieces</h2>
+      <dl class="pieces-list">
+        <div><dt><img src="pieces/wK.svg" alt="" width="44" height="44">King</dt><dd>One square in any direction. It can never move into check.</dd></div>
+        <div><dt><img src="pieces/wQ.svg" alt="" width="44" height="44">Queen</dt><dd>Any distance in a straight line or diagonal.</dd></div>
+        <div><dt><img src="pieces/wR.svg" alt="" width="44" height="44">Rook</dt><dd>Any distance horizontally or vertically.</dd></div>
+        <div><dt><img src="pieces/wB.svg" alt="" width="44" height="44">Bishop</dt><dd>Any distance diagonally.</dd></div>
+        <div><dt><img src="pieces/wN.svg" alt="" width="44" height="44">Knight</dt><dd>An L shape: two squares, then one to the side. It jumps over pieces.</dd></div>
+        <div><dt><img src="pieces/wP.svg" alt="" width="44" height="44">Pawn</dt><dd>One square forward, or two from its starting square. It captures one square diagonally forward.</dd></div>
+      </dl>
 
-      <section class="guide-section">
-        <h3>The board</h3>
-        <p>Chess is played on an 8×8 board. The bottom-right corner square should be a light color. Each player starts with sixteen pieces: one king, one queen, two rooks, two bishops, two knights, and eight pawns.</p>
-        <p><strong>White</strong> moves first, then players alternate turns. In LunchMate you can play two humans on one device (“Player vs Player”) or you as White against the AI (“Player vs AI”).</p>
-      </section>
+      <h2>Special moves</h2>
+      <p><strong>Castling.</strong> The king moves two squares toward a rook, and the rook hops over it. Neither may have moved, the squares between must be empty, and the king cannot castle out of, through, or into check.</p>
+      <p><strong>En passant.</strong> If a pawn moves two squares and lands beside yours, you may capture it as if it had moved one. Only on your very next turn.</p>
+      <p><strong>Promotion.</strong> A pawn that reaches the far side becomes a queen, rook, bishop or knight.</p>
 
-      <section class="guide-section">
-        <h3>How the pieces move</h3>
-        <ul class="guide-list">
-          <li><strong>King</strong> — One square in any direction. The king may not move into check.</li>
-          <li><strong>Queen</strong> — Any number of squares in a straight line: horizontally, vertically, or diagonally.</li>
-          <li><strong>Rook</strong> — Any number of squares horizontally or vertically.</li>
-          <li><strong>Bishop</strong> — Any number of squares diagonally.</li>
-          <li><strong>Knight</strong> — Moves in an “L” shape: two squares in one direction and one square perpendicular. It can jump over other pieces.</li>
-          <li><strong>Pawn</strong> — Forward one square (or two from its starting rank if both squares are empty). It captures diagonally forward one square, not straight ahead.</li>
-        </ul>
-      </section>
+      <h2>How a game ends</h2>
+      <p>You win by checkmate or when your opponent's clock runs out. A game is drawn by stalemate (no legal move, but not in check), the same position three times, fifty moves each with no capture or pawn move, or too few pieces left to checkmate.</p>
 
-      <section class="guide-section">
-        <h3>Special moves</h3>
-        <ul class="guide-list">
-          <li><strong>Castling</strong> — Once per game, if neither the king nor the involved rook has moved and the path is clear and safe, the king moves two squares toward the rook and the rook jumps to the other side of the king. You cannot castle out of check, through check, or with a king that has moved.</li>
-          <li><strong>En passant</strong> — If an enemy pawn moves two squares forward and lands beside your pawn, you may capture it “in passing” as if it had only moved one square, on the very next turn only.</li>
-          <li><strong>Promotion</strong> — When a pawn reaches the far rank, it becomes a queen, rook, bishop, or knight (usually a queen).</li>
-        </ul>
-      </section>
+      <h2 id="cube-chess">Cube chess</h2>
+      <p>The cube mode follows Raumschach, a 5×5×5 game from 1907. Each side has 20 pieces on five stacked levels. There is no castling, no two-square pawn move and no en passant.</p>
+      <p><strong>Rook</strong> moves through the faces of the cubes, <strong>bishop</strong> through the edges, and the new <strong>unicorn</strong> through the corners. The queen does all three, and the king takes one step in any of those directions. The knight goes two one way and one another, in any two dimensions.</p>
+      <p><strong>Pawns</strong> step one square forward or one level toward the far side, and capture diagonally toward it. They promote on the far rank of the far level.</p>
 
-      <section class="guide-section">
-        <h3>Check, checkmate, and stalemate</h3>
-        <ul class="guide-list">
-          <li><strong>Check</strong> — Your king is attacked. You must get out of check by moving the king, blocking with another piece, or capturing the attacking piece.</li>
-          <li><strong>Checkmate</strong> — You are in check and have no legal move. You lose.</li>
-          <li><strong>Stalemate</strong> — You are not in check but have no legal move. The game is a draw.</li>
-        </ul>
-      </section>
-
-      <section class="guide-section">
-        <h3>Draws</h3>
-        <p>Besides stalemate, games can end in a draw when there is not enough material left to deliver checkmate (for example, king versus king). LunchMate will detect some of these cases automatically.</p>
-      </section>
-
-      <section class="guide-section guide-lunchmate">
-        <h3>Playing on LunchMate</h3>
-        <ol class="guide-steps">
-          <li>Open <strong>Start game</strong> from the home page.</li>
-          <li>Click a piece of your color, then click a highlighted square to move.</li>
-          <li>Use <strong>New game</strong> to reset the board and clocks.</li>
-          <li>Each side starts with <strong>10:00</strong> on the clock; the active player’s timer counts down.</li>
-        </ol>
-        <p class="guide-cta"><a href="game.html" class="start-button">Go to the game</a></p>
-      </section>
+      <p><a class="btn primary" href="game.html">Play classic</a> <a class="btn" href="cube.html">Play cube chess</a></p>
     </article>
   </main>
 
-  <footer>
-    <p>&copy; 2026 LunchMate Chess. All rights reserved.</p>
-    <p>Made for bored coworkers worldwide.</p>
-    <ul>
-      <li><a href="https://instagram.com/">Instagram</a></li>
-      <li><a href="https://x.com/">X</a></li>
-      <li><a href="https://tiktok.com/">TikTok</a></li>
-    </ul>
+  <footer class="site-footer">
+    <p>&copy; 2026 LunchMate Chess</p>
   </footer>
 </body>
 </html>

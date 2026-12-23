@@ -2,119 +2,40 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>LunchMate Chess</title>
+  <meta name="description" content="Quick browser chess for lunch breaks. Play a coworker or the computer.">
   <link rel="stylesheet" href="styles.css">
-  <link rel="icon" type="image/x-icon" href="Adobe Express - file.png">
+  <link rel="icon" type="image/png" href="logo.png">
 </head>
-
-<body class="page-home">
-  <header>
-    <h1>LunchMate Chess</h1>
-    <p>Beat boredom, one move at a time</p>
+<body class="home">
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="logo.png" alt="" width="32" height="32">LunchMate Chess</a>
     <nav>
-      <a href="index.html" aria-current="page">Home</a>
       <a href="game.html">Play</a>
-      <a href="Howtoplay.html">How to Play</a>
+      <a href="Howtoplay.html">How to play</a>
       <a href="About.html">About</a>
       <a href="ContactUs.html">Contact</a>
     </nav>
   </header>
 
-  <main class="home-main">
-    <section class="home-hero" aria-labelledby="hero-heading">
-      <p class="hero-eyebrow">Office-friendly chess</p>
-      <h2 id="hero-heading">Play a full game in your browser</h2>
-      <p class="hero-lead">
-        Challenge a coworker on the same device or practice against the AI. Each side gets ten minutes on the clock—perfect for a lunch break.
-      </p>
-      <div class="home-actions">
-        <a href="game.html" class="start-button">Start game</a>
-        <a href="Howtoplay.html" class="btn-secondary">How to play chess</a>
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Chess that fits in a lunch break.</h1>
+        <p class="lead">Play a coworker on the same screen, or take on the computer. No account, nothing to install.</p>
+        <p class="actions">
+          <a class="btn primary" href="game.html">Play now</a>
+          <a class="btn" href="cube.html">Try cube chess</a>
+          <a class="text-link" href="Howtoplay.html">New to chess?</a>
+        </p>
       </div>
-    </section>
-
-    <section class="home-features" aria-label="What you can do">
-      <article class="feature-card">
-        <h3>Hot seat</h3>
-        <p>Pass the laptop: white and black take turns on one screen, just like a real board.</p>
-      </article>
-      <article class="feature-card">
-        <h3>Vs AI</h3>
-        <p>Black is played by a simple computer opponent when you want to practice openings.</p>
-      </article>
-      <article class="feature-card">
-        <h3>Timers &amp; rules</h3>
-        <p>Standard chess rules—castling, en passant, promotion, check, checkmate, and stalemate.</p>
-      </article>
-    </section>
-
-    <section class="leaderboard home-leaderboard">
-      <h2>Local leaderboard</h2>
-      <p class="leaderboard-hint">Scores are saved in this browser only (not on a server).</p>
-      <div class="table-wrap">
-        <table id="leaderboard-table">
-          <thead>
-            <tr><th>Rank</th><th>Name</th><th>Score</th></tr>
-          </thead>
-          <tbody></tbody>
-        </table>
-      </div>
-    </section>
-
-    <section class="coming-soon home-coming-soon">
-      <h3>Puzzles &amp; challenges</h3>
-      <p>Daily chess puzzles and office tournaments are on the roadmap.</p>
-    </section>
-
-    <section class="testimonials">
-      <h2>What our players say</h2>
-      <div class="testimonial-row">
-        <div class="testimonial-card">
-          <img src="noprofilepic.jpg" alt="Saad Mobarak" class="testimonial-img">
-          <p>“Perfect for our office! We have daily tournaments and it brought the team closer.”</p>
-          <div class="testimonial-author">
-            <strong>Saad Mobarak</strong><br>
-            <span>Mechanical engineer, AMCA</span>
-          </div>
-        </div>
-        <div class="testimonial-card">
-          <img src="noprofilepic.jpg" alt="" class="testimonial-img testimonial-img-placeholder" width="60" height="60" aria-hidden="true">
-          <p>“The ten-minute format is genius. I can squeeze in a game during lunch.”</p>
-          <div class="testimonial-author">
-            <strong>Jordan Dest</strong><br>
-            <span>Finance, PNC Bank</span>
-          </div>
-        </div>
-        <div class="testimonial-card">
-          <img src="noprofilepic.jpg" alt="" class="testimonial-img testimonial-img-placeholder" width="60" height="60" aria-hidden="true">
-          <p>“Great way to take a mental break. It keeps games fun and competitive.”</p>
-          <div class="testimonial-author">
-            <strong>Sarah Hassan</strong><br>
-            <span>Marketing, KNPC</span>
-          </div>
-        </div>
-      </div>
+      <img class="hero-art" src="logo.png" alt="A chess knight rising out of a sandwich" width="256" height="256">
     </section>
   </main>
 
-  <section class="cta home-cta" aria-labelledby="cta-heading">
-    <div class="cta-inner">
-      <h2 id="cta-heading">Ready to play?</h2>
-      <p>Open the board, pick a mode, and make your first move.</p>
-      <a href="game.html" class="cta-button">Start playing now</a>
-    </div>
-  </section>
-
-  <footer>
-    <p>&copy; 2026 LunchMate Chess. All rights reserved.</p>
-    <p>Made for bored coworkers worldwide.</p>
-    <ul>
-      <li><a href="https://instagram.com/">Instagram</a></li>
-      <li><a href="https://x.com/">X</a></li>
-      <li><a href="https://tiktok.com/">TikTok</a></li>
-    </ul>
+  <footer class="site-footer">
+    <p>&copy; 2026 LunchMate Chess</p>
   </footer>
-  <script src="leaderboard.js"></script>
 </body>
 </html>

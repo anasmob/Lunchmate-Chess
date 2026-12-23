@@ -1,44 +1,40 @@
 # LunchMate Chess
 
-Browser-based chess for quick games—hot seat (two players, one device) or vs a simple AI. Built with HTML, CSS, and JavaScript.
+Quick browser chess for lunch breaks. Play a friend on one screen, or the computer.
+Plain HTML, CSS and JavaScript, with no build step.
 
-## Live site (GitHub Pages)
+## Features
 
-Your live URL (after deploy works) is:
+- Full rules, including castling, en passant, promotion, repetition and fifty-move draws
+- Click, drag or keyboard to move
+- Computer opponent with three levels, playing either colour
+- 5, 10 or 15 minute clocks, or none
+- Undo, flip board, move list and captured pieces
+- Cube chess: a 5×5×5 mode (Raumschach) with its own computer opponent
 
-**`https://YOUR_USERNAME.github.io/YOUR_REPO_NAME/`**
+## Files
 
-- The **repo** page (`github.com/...`) only shows this README — that is normal.
-- The **game** is only on the **`github.io`** link above.
+| File | What it does |
+|---|---|
+| `index.html` | Home |
+| `game.html` + `chess.js` | Game screen |
+| `engine.js` | Chess rules and computer opponent |
+| `cube.html` + `cube.js` | Cube chess screen |
+| `cube-engine.js` | Cube chess rules and computer opponent |
+| `styles.css` | All styling |
+| `contact.js` | Thank-you redirect for the contact form |
+| `pieces/` | Piece artwork |
 
-### If you only see the README title on a blank page
+## Run it
 
-This repo includes **GitHub Actions** (`.github/workflows/deploy-github-pages.yml`) so the whole site is uploaded as static files.
+Open `index.html` in a browser. Pushing to `main` deploys to GitHub Pages
+(Settings → Pages → Source: GitHub Actions).
 
-1. On GitHub: **Settings → Pages**.
-2. Under **Build and deployment → Source**, choose **GitHub Actions** (not “Deploy from a branch”).
-3. Push the latest code, then open the **Actions** tab and wait until **Deploy site to GitHub Pages** finishes with a green check.
-4. Open your **`https://YOUR_USERNAME.github.io/YOUR_REPO_NAME/`** link again (hard-refresh: `Ctrl+F5`).
+The contact form uses [FormSubmit](https://formsubmit.co).
 
-First run: you may need to **allow workflows** (Settings → Actions → General) if Actions are disabled for the repo.
+## Credits
 
-## Run locally
-
-Open `index.html` in a browser, or use any static file server (for example VS Code Live Server).
-
-## Play
-
-- **Home:** `index.html`
-- **Game:** `game.html` (needs the `pieces/` folder with PNG piece images)
-
-## Project structure
-
-- `styles.css` — site-wide styles  
-- `chess.js` — game logic and UI  
-- `leaderboard.js` — local leaderboard (localStorage)  
-- `contact.js` — sets the thank-you redirect URL for the contact form  
-- **Contact form** — uses [FormSubmit](https://formsubmit.co) to forward messages to the owner’s email (no backend). After the first submission, check **anasmob08@gmail.com** for a one-time activation link from FormSubmit.
-
-## License
-
-All rights reserved unless you choose to add an open license for GitHub.
+Chess pieces by Colin Burnett
+([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)), taken from the
+[python-chess](https://github.com/niklasf/python-chess) package. The unicorn is the
+knight with a horn added, under the same licence.
