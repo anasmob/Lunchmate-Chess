@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cube chess — LunchMate Chess</title>
+  <meta name="description" content="Three-dimensional chess on a 5×5×5 cube.">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/png" href="logo.png">
+</head>
+<body class="play cube-page">
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="logo.png" alt="" width="32" height="32">LunchMate Chess</a>
+    <nav>
+      <a href="game.html" aria-current="page">Play</a>
+      <a href="Howtoplay.html">How to play</a>
+      <a href="About.html">About</a>
+      <a href="ContactUs.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1 class="visually-hidden">Cube chess</h1>
+    <nav class="modes" aria-label="Game mode"><a href="game.html">Classic</a><a href="cube.html" aria-current="page">Cube 3D</a></nav>
+    <div class="cube-layout">
+      <div class="cube-column">
+        <div class="cube-bar">
+          <p class="status" id="status" aria-live="polite"></p>
+          <span class="cube-clock" id="clock-w">White <b></b></span>
+          <span class="cube-clock" id="clock-b">Black <b></b></span>
+        </div>
+        <div class="cube-wrap">
+          <canvas id="cube" aria-label="3D view of the cube. The level boards show the same game."></canvas>
+          <div class="overlay" id="promotion" hidden><div class="dialog"><p>Promote to</p><div class="dialog-actions">
+            <button type="button" class="btn" data-promo="q">Queen</button><button type="button" class="btn" data-promo="u">Unicorn</button>
+            <button type="button" class="btn" data-promo="r">Rook</button><button type="button" class="btn" data-promo="b">Bishop</button>
+            <button type="button" class="btn" data-promo="n">Knight</button></div></div></div>
+          <div class="overlay" id="result" hidden><div class="dialog"><p id="result-text"></p><div class="dialog-actions">
+            <button type="button" class="btn primary" id="rematch">Rematch</button><button type="button" class="btn" id="view-board">View board</button></div></div></div>
+        </div>
+        <p class="hint" id="hint"></p>
+        <div class="tools">
+          <label>Spread levels <input type="range" id="spread" min="0.8" max="2.8" step="0.05" value="1.9"></label>
+          <button type="button" class="btn" id="spin">Spin</button>
+          <button type="button" class="btn" id="reset-view">Reset view</button>
+          <button type="button" class="btn" id="undo">Undo</button>
+        </div>
+        <div class="cube-setup">
+          <label>Opponent <select id="opponent"><option value="easy">Computer — easy</option><option value="hard">Computer — hard</option><option value="human">Friend (same screen)</option></select></label>
+          <label id="side-field">You play <select id="side"><option value="w">White</option><option value="b">Black</option></select></label>
+          <label>Clock <select id="time"><option value="0">No clock</option><option value="900">15 minutes</option><option value="1800">30 minutes</option></select></label>
+          <button type="button" class="btn primary" id="new">New game</button>
+        </div>
+      </div>
+      <div class="levels" id="levels"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 LunchMate Chess</p>
+  </footer>
+  <script src="cube-engine.js"></script>
+  <script src="cube.js"></script>
+</body>
+</html>
