@@ -81,6 +81,7 @@ main { flex: 1; width: 100%; max-width: 1080px; margin: 0 auto; padding: 40px 24
 .column { max-width: 660px; margin: 0 auto; }
 .column.narrow { max-width: 480px; }
 .about { max-width: 920px; display: grid; grid-template-columns: 260px 1fr; gap: 48px; align-items: start; }
+.about h2 { margin-top: 28px; }
 .portrait { width: 100%; height: auto; border-radius: 6px; }
 
 .pieces-list { margin: 0; }
